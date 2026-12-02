@@ -1,6 +1,6 @@
 class TreeNode:
     def __init__(self, val):
-        self.value = val
+        self.val = val
         self.left = None
         self.right = None
 
