@@ -1,3 +1,9 @@
+class TreeNode:
+    def __init__(self, val):
+        self.val= val
+        self.right = None
+        self.left = None
+        
 class Solution:
     def inorderTraversal(self, root: TreeNode | None) -> list[int]:
         values = []
